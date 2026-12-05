@@ -92,14 +92,14 @@ document.addEventListener("DOMContentLoaded", () => {
     // 3. SKILLS DATA
     const skillsData = [
         { name: "Python / Flask", level: 50 },
-        { name: "Java", level: 20 },
-        { name: "C++", level: 30 },
+        { name: "Django/Django Rest Framework", level: 50},
+        { name: "PHP", level: 30},
         { name: "HTML5 / CSS3", level: 60 },
         { name: "JavaScript (ES6+)", level: 50 },
-        { name: "SQLite / MySQL / Database Schema", level: 55 },
-        { name: "IA Générative & Prompts", level: 60 },
-        { name: "CustomTkinter, Tkinter, & Kivy", level: 60 },
-        { name: "Git / GitHub / Vercel", level: 60 }
+        { name: "SQLite / MySQL / Database Schema", level: 50 },
+        { name: "IA Générative & Prompts", level: 50 },
+        { name: "CustomTkinter, Tkinter, & Kivy", level: 50 },
+        { name: "Git / GitHub / Vercel", level: 50 }
     ];
 
     const skillsContainer = document.querySelector("#skills-container");
