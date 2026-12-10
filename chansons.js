@@ -112,6 +112,14 @@ const chansonsData = [
         duree: "07:27",
         description: "Chanson dedie a la famille Magayane. Ambiance de Rumba congolaise moderne, romatique et festivale.",
         fichier: "Audio/Bolingo ya libota Magayane.mp3"
+    },
+    {
+        id: 15,
+        titre: "Bolingo ya libota Magayane_family",
+        categorie: "Fêtes",
+        duree: "06:41",
+        description: "Chanson dedie a la famille Magayane. Ambiance de Rumba congolaise moderne, romatique et festivale.",
+        fichier: "Audio/Magayane_family.mp3"
     }
   
 ];
